@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it."
+title: "Student employment and academic life: bounds-based analysis code"
+authors:
+  - family-names: "Zhoomart kyzy"
+    given-names: "Zhamal"
+  - family-names: "Mekuria"
+    given-names: "Remudin Reshid"
+version: "4.0"
